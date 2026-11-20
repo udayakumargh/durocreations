@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Glass Morphism</title>
+    <style>
+        body{
+            /*background: #0a0a14;*/
+        }
+        .glass{
+            background:rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border:1px solid rgba(255,255,255,0.2);
+            border-radius: 16px;
+        }
+        .btn{
+            background: #2563eb;
+            color:#fff;
+            padding: 12px 24px;
+            border-radius: 16px;
+            transition: :all 0.3s ease;
+            border:1px solid rgba(255,255,255,0.2);
+        }
+        .btn:hover{
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            cursor: pointer;
+            background:rgba(255,255,255,0.5);
+            backdrop-filter: blur(10px);
+            border:1px solid rgba(255,255,255,0.2);
+            border-radius: 16px;
+            color:#2563eb;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div>
+<button class="btn">Click</button>
+</div>
+</body>
+</html>
